@@ -1,0 +1,52 @@
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments / local Python runtimes
+venv/
+venv_rocm/
+python312/
+.env
+.env.*
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Model / tool caches
+.cache/
+.huggingface/
+
+# Project-generated outputs
+voice_segments/
+voice_segments_asr/
+voice_segments_vad/
+result_large/
+*_segments/
+pure_voice/
+with_bgm/
+*.log
+
+# Audio / video outputs and temporary exports
+*_temp_audio.wav
+*_temp_audio_44k.wav
+voice_all_concat.wav
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Claude / local tooling
+.claude/worktrees/
